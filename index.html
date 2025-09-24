@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">    
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" href="user.png">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <i class="fas fa-user-circle text-primary"></i> MyPortfolio
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item"><a class="nav-link" href="#home"><i class="fas fa-home"></i> Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><i class="fas fa-user"></i> About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><i class="fas fa-briefcase"></i> Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        <li class="nav-item ms-2">
+          <a href="resume.pdf" download class="btn btn-outline-primary"><i class="fas fa-download"></i> Resume</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    
+    <!-- HOME / HERO SECTION -->
+<section class="hero vh-100 d-flex align-items-center justify-content-center">
+  <div class="container text-center hero-content">
+    <h1 class="hero-title">Hi, I'm Avinand</h1>
+    <p class="hero-subtitle">Passionate <span class="highlight">Web Developer</span> | Creative Thinker | Lifelong Learner</p>
+    <a href="#projects" class="btn btn-primary btn-lg hero-btn">View My Projects</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section py-5">
+  <div class="container text-center about-box p-4">
+    <div class="row align-items-center">
+      <div class="col-md-4 mb-4 mb-md-0">
+        <img src="user.png" alt="Profile Picture" class="img-fluid rounded-circle about-img">
+      </div>
+      <div class="col-md-8 text-md-start">
+        <h2><i class="fas fa-user text-info"></i> About Me</h2>
+        <p>
+          I am a dedicated <strong>web developer</strong> with a passion for creating responsive and user-friendly websites.
+          I enjoy solving problems and learning new technologies to improve my development skills.
+        </p>
+        <p>
+          I specialize in <strong>HTML, CSS, JavaScript, React, Node.js, and MongoDB</strong>. 
+          I am constantly exploring new tools and techniques to become a <strong>better full-stack developer</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="section py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="fas fa-graduation-cap"></i> Education</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6 mb-4">
+        <div class="edu-card p-4 text-center">
+          <h4>Bachelor of Computer Applications (BCA)</h4>
+          <p class="mb-1"><strong>XYZ University</strong></p>
+          <p class="text-muted">2020 – 2023</p>
+        </div>
+      </div>
+      <!-- Add more education cards here if needed -->
+    </div>
+  </div>
+</section>
+
+
+<!-- INTERNSHIP -->
+<section id="internship" class="section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="fas fa-briefcase"></i> Internship</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8 mb-4">
+        <div class="internship-card p-4">
+          <h4>MERN Stack Development Internship</h4>
+          <p class="mb-1"><strong>Irohub Infotech, Kakkanad</strong></p>
+          <p class="text-muted">
+            Gained hands-on experience in building full-stack web applications, integrating APIs, 
+            and collaborating effectively in a team environment.
+          </p>
+        </div>
+      </div>
+      <!-- Add more internship cards here if needed -->
+    </div>
+  </div>
+</section>
+
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="fas fa-certificate"></i> Certificates</h2>
+    <div class="row justify-content-center g-4">
+      
+      <div class="col-md-6 col-lg-4">
+        <div class="certificate-card p-4 text-center">
+          <i class="fas fa-check-circle text-success fa-2x mb-2"></i>
+          <h5>JavaScript Developer</h5>
+          <p class="text-muted">Coursera</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="certificate-card p-4 text-center">
+          <i class="fas fa-check-circle text-success fa-2x mb-2"></i>
+          <h5>MongoDB for Beginners</h5>
+          <p class="text-muted">MongoDB University</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="certificate-card p-4 text-center">
+          <i class="fas fa-check-circle text-success fa-2x mb-2"></i>
+          <h5>React.js Certification</h5>
+          <p class="text-muted">Udemy</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="certificate-card p-4 text-center">
+          <i class="fas fa-check-circle text-success fa-2x mb-2"></i>
+          <h5>Full Stack Development</h5>
+          <p class="text-muted">FreeCodeCamp</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="fas fa-code"></i> My Skills</h2>
+    <div class="row justify-content-center g-4">
+
+      <!-- FRONTEND -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 text-center">
+          <div class="mb-3"><i class="fas fa-desktop fa-2x text-primary"></i></div>
+          <h4>Frontend</h4>
+          <p><i class="fab fa-html5 text-danger"></i> HTML</p>
+          <p><i class="fab fa-css3-alt text-primary"></i> CSS</p>
+          <p><i class="fab fa-react text-info"></i> React</p>
+          <p><i class="fab fa-bootstrap text-primary"></i> Bootstrap</p>
+          <p><img src="SVGS/Tailwind.svg" alt="Tailwind icon" style="width:30px;"> Tailwind CSS</p>
+        </div>
+      </div>
+
+      <!-- BACKEND -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 text-center">
+          <div class="mb-3"><i class="fas fa-server fa-2x text-success"></i></div>
+          <h4>Backend</h4>
+          <p><i class="fab fa-node-js text-success"></i> Node.js</p>
+          <p><img src="SVGS/Express.svg" alt="Express icon" style="width:30px;"> Express.js</p>
+        </div>
+      </div>
+
+      <!-- PROGRAMMING & DATABASES -->
+      <div class="col-md-6 col-lg-4">
+        <div class="skill-card p-4 text-center">
+          <div class="mb-3"><i class="fas fa-database fa-2x text-warning"></i></div>
+          <h4>Programming & Databases</h4>
+          <p><i class="fab fa-js text-warning"></i> JavaScript</p>
+          <p><i class="fas fa-database text-secondary"></i> MongoDB</p>
+          <p><i class="fas fa-leaf text-success"></i> Mongoose</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section py-5">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="fas fa-briefcase"></i> Projects</h2>
+    <div class="row justify-content-center g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card p-4">
+          <h5><i class="fas fa-check-circle text-success me-2"></i> Personal Portfolio Website</h5>
+          <p class="text-muted">Responsive portfolio built with React.</p>
+          <a href="https://yourportfolio.com" target="_blank" class="project-link">View Project</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card p-4">
+          <h5><i class="fas fa-check-circle text-success me-2"></i> Task Manager App</h5>
+          <p class="text-muted">CRUD operations built with MERN stack.</p>
+          <a href="#" class="project-link">View Project</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="project-card p-4">
+          <h5><i class="fas fa-check-circle text-success me-2"></i> Weather App</h5>
+          <p class="text-muted">Fetches live weather data using external API with React.</p>
+          <a href="#" class="project-link">View Project</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section py-5 bg-light">
+  <div class="container">
+    <div class="contact-card p-5 text-center">
+      <h2 class="mb-3"><i class="fas fa-envelope"></i> Contact Me</h2>
+      <p class="mb-4">Have a project in mind or just want to say hello? Feel free to reach out!</p>
+      
+      <ul class="contact-info list-unstyled mb-4">
+        <li><i class="fas fa-envelope me-2"></i> <strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a></li>
+        <li><i class="fab fa-github me-2"></i> <strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></li>
+        <li><i class="fab fa-linkedin me-2"></i> <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/yourusername" target="_blank">linkedin.com/in/yourusername</a></li>
+      </ul>
+
+      <form class="contact-form" action="mailto:youremail@example.com" method="POST" enctype="text/plain">
+        <div class="mb-3">
+          <input type="text" name="name" placeholder="Your Name" required class="form-input">
+        </div>
+        <div class="mb-3">
+          <input type="email" name="email" placeholder="Your Email" required class="form-input">
+        </div>
+        <div class="mb-3">
+          <textarea name="message" rows="4" placeholder="Your Message" required class="form-input"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer bg-dark text-light py-5">
+  <div class="container">
+    <div class="row footer-content text-center text-md-start gy-4">
+
+      <!-- About -->
+      <div class="col-md-4">
+        <h5>MyPortfolio</h5>
+        <p>A showcase of my projects, skills, and journey as a developer.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h6>Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#about" class="footer-link">About</a></li>
+          <li><a href="#projects" class="footer-link">Projects</a></li>
+          <li><a href="#contact" class="footer-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Connect -->
+      <div class="col-md-4">
+        <h6>Connect</h6>
+        <a href="https://github.com/yourusername" target="_blank" class="footer-icon"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" class="footer-icon"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:youremail@example.com" class="footer-icon"><i class="fas fa-envelope"></i></a>
+      </div>
+
+    </div>
+    <hr class="my-4" style="border-color: rgba(255,255,255,0.2);">
+    <p class="text-center mb-0">© 2025 MyPortfolio | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+<script>
+  // Select all anchor links
+  const links = document.querySelectorAll('a[href^="#"]');
+
+  links.forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      const offset = document.querySelector('.navbar').offsetHeight;
+      const topPosition = target.offsetTop - offset;
+
+      window.scrollTo({
+        top: topPosition,
+        behavior: 'smooth'
+      });
+    });
+  });
+</script>
+
